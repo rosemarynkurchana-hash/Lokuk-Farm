@@ -1,0 +1,11 @@
+{
+  "name": "lokuk-farm",
+  "version": "1.0.0",
+  "description": "Lokuk Farm website — Tailwind CSS front end with a PHP contact handler",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/style.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./css/style.css --watch"
+  },
+  "devDependencies": { "tailwindcss": "3.4.17" }
+}

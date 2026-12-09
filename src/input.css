@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { @apply bg-mist font-sans text-leaf-900 antialiased; }
+  h1, h2, h3, h4 { @apply font-display; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5; }
+  .sec { @apply py-16 md:py-24; }
+  .title { @apply text-3xl font-bold leading-tight sm:text-4xl; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yolk-500; }
+  .btn-primary { @apply bg-yolk-400 text-leaf-900 hover:bg-yolk-500; }
+  .btn-wa { @apply bg-[#25D366] text-leaf-900 hover:brightness-95; }
+  .btn-sm { @apply bg-leaf-700 px-4 py-2 text-sm text-white hover:bg-leaf-800; }
+  .label { @apply mb-1 block text-sm font-semibold; }
+  .field { @apply w-full rounded-xl border border-leaf-900/20 bg-white px-4 py-3 focus:border-leaf-600 focus:outline-none focus:ring-2 focus:ring-leaf-600/30; }
+  .lk-pop { @apply animate-pop; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
+}
